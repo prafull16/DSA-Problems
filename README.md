@@ -17,6 +17,7 @@ Daily DSA problems
 | [0036-valid-sudoku](https://github.com/prafull16/DSA-Problems/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/prafull16/DSA-Problems/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/prafull16/DSA-Problems/tree/master/0040-combination-sum-ii) |
+| [0045-jump-game-ii](https://github.com/prafull16/DSA-Problems/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/prafull16/DSA-Problems/tree/master/0048-rotate-image) |
 | [0055-jump-game](https://github.com/prafull16/DSA-Problems/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/prafull16/DSA-Problems/tree/master/0056-merge-intervals) |
@@ -217,6 +218,7 @@ Daily DSA problems
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/prafull16/DSA-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/prafull16/DSA-Problems/tree/master/0022-generate-parentheses) |
+| [0045-jump-game-ii](https://github.com/prafull16/DSA-Problems/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/prafull16/DSA-Problems/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/prafull16/DSA-Problems/tree/master/0070-climbing-stairs) |
 | [0097-interleaving-string](https://github.com/prafull16/DSA-Problems/tree/master/0097-interleaving-string) |
@@ -308,6 +310,7 @@ Daily DSA problems
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/prafull16/DSA-Problems/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/prafull16/DSA-Problems/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/prafull16/DSA-Problems/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/prafull16/DSA-Problems/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/prafull16/DSA-Problems/tree/master/0455-assign-cookies) |
