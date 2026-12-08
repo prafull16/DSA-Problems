@@ -51,6 +51,7 @@ Daily DSA problems
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prafull16/DSA-Problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1980-find-unique-binary-string](https://github.com/prafull16/DSA-Problems/tree/master/1980-find-unique-binary-string) |
 | [2029-stone-game-ix](https://github.com/prafull16/DSA-Problems/tree/master/2029-stone-game-ix) |
+| [2256-minimum-average-difference](https://github.com/prafull16/DSA-Problems/tree/master/2256-minimum-average-difference) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/prafull16/DSA-Problems/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/prafull16/DSA-Problems/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/prafull16/DSA-Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -332,6 +333,7 @@ Daily DSA problems
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/prafull16/DSA-Problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/prafull16/DSA-Problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/prafull16/DSA-Problems/tree/master/1930-unique-length-3-palindromic-subsequences) |
+| [2256-minimum-average-difference](https://github.com/prafull16/DSA-Problems/tree/master/2256-minimum-average-difference) |
 | [3212-count-submatrices-with-equal-frequency-of-x-and-y](https://github.com/prafull16/DSA-Problems/tree/master/3212-count-submatrices-with-equal-frequency-of-x-and-y) |
 ## Counting Sort
 |  |
