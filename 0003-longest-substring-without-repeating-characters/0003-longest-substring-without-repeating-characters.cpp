@@ -1,21 +1,27 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        vector<int> lastSeen(256, -1);
-        int left = 0;
-        int ans = 0;
 
-        for (int right = 0; right < s.size(); right++) {
-            char ch = s[right];
+        unordered_set<char> st;
+        int l = 0;
+        int r = 0;
+        int maxi = 0;
 
-            if (lastSeen[ch] >= left) {
-                left = lastSeen[ch] + 1;
+        while(r < s.size()) {
+
+            char ch = s[r];
+
+            if(st.find(ch) != st.end()) {
+                st.erase(s[l]);
+                l++;
             }
-
-            lastSeen[ch] = right;
-            ans = max(ans, right - left + 1);
+            else {
+                st.insert(ch);
+                maxi = max(maxi, r-l+1);
+                r++;
+            }
         }
 
-        return ans;
+        return maxi;
     }
 };
