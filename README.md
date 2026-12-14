@@ -472,6 +472,7 @@ Daily DSA problems
 | [0183-customers-who-never-order](https://github.com/prafull16/DSA-Problems/tree/master/0183-customers-who-never-order) |
 | [0184-department-highest-salary](https://github.com/prafull16/DSA-Problems/tree/master/0184-department-highest-salary) |
 | [0550-game-play-analysis-iv](https://github.com/prafull16/DSA-Problems/tree/master/0550-game-play-analysis-iv) |
+| [0585-investments-in-2016](https://github.com/prafull16/DSA-Problems/tree/master/0585-investments-in-2016) |
 | [0601-human-traffic-of-stadium](https://github.com/prafull16/DSA-Problems/tree/master/0601-human-traffic-of-stadium) |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/prafull16/DSA-Problems/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 ## Quicksort
