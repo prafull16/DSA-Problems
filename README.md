@@ -482,6 +482,7 @@ Daily DSA problems
 | [0626-exchange-seats](https://github.com/prafull16/DSA-Problems/tree/master/0626-exchange-seats) |
 | [0627-swap-sex-of-employees](https://github.com/prafull16/DSA-Problems/tree/master/0627-swap-sex-of-employees) |
 | [1045-customers-who-bought-all-products](https://github.com/prafull16/DSA-Problems/tree/master/1045-customers-who-bought-all-products) |
+| [1070-product-sales-analysis-iii](https://github.com/prafull16/DSA-Problems/tree/master/1070-product-sales-analysis-iii) |
 ## Quicksort
 |  |
 | ------- |
