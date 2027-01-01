@@ -38,6 +38,7 @@ Daily DSA problems
 | [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/prafull16/DSA-Problems/tree/master/0204-count-primes) |
 | [0216-combination-sum-iii](https://github.com/prafull16/DSA-Problems/tree/master/0216-combination-sum-iii) |
+| [0229-majority-element-ii](https://github.com/prafull16/DSA-Problems/tree/master/0229-majority-element-ii) |
 | [0435-non-overlapping-intervals](https://github.com/prafull16/DSA-Problems/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/prafull16/DSA-Problems/tree/master/0455-assign-cookies) |
 | [0704-binary-search](https://github.com/prafull16/DSA-Problems/tree/master/0704-binary-search) |
@@ -95,6 +96,7 @@ Daily DSA problems
 | [0075-sort-colors](https://github.com/prafull16/DSA-Problems/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/prafull16/DSA-Problems/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/prafull16/DSA-Problems/tree/master/0229-majority-element-ii) |
 | [0435-non-overlapping-intervals](https://github.com/prafull16/DSA-Problems/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/prafull16/DSA-Problems/tree/master/0455-assign-cookies) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/prafull16/DSA-Problems/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
@@ -142,6 +144,7 @@ Daily DSA problems
 | [0140-word-break-ii](https://github.com/prafull16/DSA-Problems/tree/master/0140-word-break-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/prafull16/DSA-Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/prafull16/DSA-Problems/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/prafull16/DSA-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/prafull16/DSA-Problems/tree/master/0904-fruit-into-baskets) |
 | [1386-cinema-seat-allocation](https://github.com/prafull16/DSA-Problems/tree/master/1386-cinema-seat-allocation) |
@@ -360,6 +363,7 @@ Daily DSA problems
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/prafull16/DSA-Problems/tree/master/0229-majority-element-ii) |
 | [2029-stone-game-ix](https://github.com/prafull16/DSA-Problems/tree/master/2029-stone-game-ix) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/prafull16/DSA-Problems/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/prafull16/DSA-Problems/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -508,4 +512,5 @@ Daily DSA problems
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/prafull16/DSA-Problems/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
