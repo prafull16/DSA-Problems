@@ -34,6 +34,7 @@ Daily DSA problems
 | [0137-single-number-ii](https://github.com/prafull16/DSA-Problems/tree/master/0137-single-number-ii) |
 | [0140-word-break-ii](https://github.com/prafull16/DSA-Problems/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/prafull16/DSA-Problems/tree/master/0152-maximum-product-subarray) |
+| [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/prafull16/DSA-Problems/tree/master/0204-count-primes) |
 | [0216-combination-sum-iii](https://github.com/prafull16/DSA-Problems/tree/master/0216-combination-sum-iii) |
 | [0435-non-overlapping-intervals](https://github.com/prafull16/DSA-Problems/tree/master/0435-non-overlapping-intervals) |
@@ -92,6 +93,7 @@ Daily DSA problems
 | [0056-merge-intervals](https://github.com/prafull16/DSA-Problems/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/prafull16/DSA-Problems/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/prafull16/DSA-Problems/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
 | [0435-non-overlapping-intervals](https://github.com/prafull16/DSA-Problems/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/prafull16/DSA-Problems/tree/master/0455-assign-cookies) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/prafull16/DSA-Problems/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
@@ -119,6 +121,7 @@ Daily DSA problems
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/prafull16/DSA-Problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0148-sort-list](https://github.com/prafull16/DSA-Problems/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
 ## Merge Sort
 |  |
 | ------- |
@@ -136,6 +139,7 @@ Daily DSA problems
 | [0073-set-matrix-zeroes](https://github.com/prafull16/DSA-Problems/tree/master/0073-set-matrix-zeroes) |
 | [0140-word-break-ii](https://github.com/prafull16/DSA-Problems/tree/master/0140-word-break-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/prafull16/DSA-Problems/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
 | [0424-longest-repeating-character-replacement](https://github.com/prafull16/DSA-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/prafull16/DSA-Problems/tree/master/0904-fruit-into-baskets) |
 | [1386-cinema-seat-allocation](https://github.com/prafull16/DSA-Problems/tree/master/1386-cinema-seat-allocation) |
@@ -352,6 +356,7 @@ Daily DSA problems
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
 | [2029-stone-game-ix](https://github.com/prafull16/DSA-Problems/tree/master/2029-stone-game-ix) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/prafull16/DSA-Problems/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/prafull16/DSA-Problems/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -496,4 +501,8 @@ Daily DSA problems
 |  |
 | ------- |
 | [1115-print-foobar-alternately](https://github.com/prafull16/DSA-Problems/tree/master/1115-print-foobar-alternately) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
