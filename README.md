@@ -20,6 +20,7 @@ Daily DSA problems
 | [0045-jump-game-ii](https://github.com/prafull16/DSA-Problems/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/prafull16/DSA-Problems/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/prafull16/DSA-Problems/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/prafull16/DSA-Problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/prafull16/DSA-Problems/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/prafull16/DSA-Problems/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/prafull16/DSA-Problems/tree/master/0057-insert-interval) |
@@ -120,6 +121,7 @@ Daily DSA problems
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/prafull16/DSA-Problems/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/prafull16/DSA-Problems/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/prafull16/DSA-Problems/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
 ## Merge Sort
@@ -235,6 +237,7 @@ Daily DSA problems
 | [0005-longest-palindromic-substring](https://github.com/prafull16/DSA-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/prafull16/DSA-Problems/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/prafull16/DSA-Problems/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/prafull16/DSA-Problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/prafull16/DSA-Problems/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/prafull16/DSA-Problems/tree/master/0070-climbing-stairs) |
 | [0097-interleaving-string](https://github.com/prafull16/DSA-Problems/tree/master/0097-interleaving-string) |
