@@ -503,6 +503,7 @@ Daily DSA problems
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/prafull16/DSA-Problems/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/prafull16/DSA-Problems/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/prafull16/DSA-Problems/tree/master/0455-assign-cookies) |
 ## Concurrency
 |  |
@@ -513,4 +514,8 @@ Daily DSA problems
 | ------- |
 | [0169-majority-element](https://github.com/prafull16/DSA-Problems/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/prafull16/DSA-Problems/tree/master/0229-majority-element-ii) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/prafull16/DSA-Problems/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
